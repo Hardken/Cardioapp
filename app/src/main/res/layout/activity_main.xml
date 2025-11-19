@@ -6,47 +6,47 @@
     android:padding="16dp"
     tools:context=".MainActivity">
 
-    <TextView
+   <TextView
         android:id="@+id/tvStatus"
         android:text="Desconectado"
         android:textSize="18sp"
         android:layout_marginBottom="10dp"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"/>
+    <!--
+        <Button
+            android:id="@+id/btnConnect"
+            android:text="Conectar ESP32-BT"
+            android:layout_marginBottom="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
 
-    <Button
-        android:id="@+id/btnConnect"
-        android:text="Conectar ESP32-BT"
-        android:layout_marginBottom="10dp"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content" />
+        <TextView
+            android:id="@+id/tvECG"
+            android:text="ECG: -&#45;&#45;"
+            android:textSize="20sp"
+            android:layout_marginBottom="6dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
 
-    <TextView
-        android:id="@+id/tvECG"
-        android:text="ECG: ---"
-        android:textSize="20sp"
-        android:layout_marginBottom="6dp"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content" />
+        <TextView
+            android:id="@+id/tvBPM"
+            android:text="BPM: -&#45;&#45;"
+            android:textSize="20sp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
 
-    <TextView
-        android:id="@+id/tvBPM"
-        android:text="BPM: ---"
-        android:textSize="20sp"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content" />
-
-    <!-- 🔹 Gráfica del ECG -->
-    <com.github.mikephil.charting.charts.LineChart
-        android:id="@+id/ecgChart"
-        android:layout_width="match_parent"
-        android:layout_height="250dp"
-        android:layout_marginTop="10dp"/>
+        &lt;!&ndash; 🔹 Gráfica del ECG &ndash;&gt;
+        <com.github.mikephil.charting.charts.LineChart
+            android:id="@+id/ecgChart"
+            android:layout_width="match_parent"
+            android:layout_height="250dp"
+            android:layout_marginTop="10dp"/>-->
 
     <!-- 🔹 Vista de la cámara + overlay para pose detection -->
     <FrameLayout
         android:layout_width="match_parent"
-        android:layout_height="300dp"
+        android:layout_height="match_parent"
         android:layout_marginTop="15dp">
 
         <androidx.camera.view.PreviewView
